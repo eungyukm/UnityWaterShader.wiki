@@ -15,6 +15,5 @@
  - Normal은 뒤로 가지 않기 때문에 Z는 언제나 127이상 이여야만 합니다.      
 
 Reference
-============          
-<https://www.youtube.com/watch?v=Y3rn-4Nup-E>    
+============           
 <https://www.youtube.com/watch?v=Y3rn-4Nup-E>      
